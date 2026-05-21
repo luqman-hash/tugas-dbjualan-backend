@@ -106,7 +106,7 @@ $res_detail   = $conn->query("SELECT * FROM detail_transaksi");
 <body>
 
 <div class="header-container">
-    <h1>🍗 Sistem Informasi D'Kriuk (Raw Data)</h1>
+    <h1>🍗 Sistem Informasi D'Kriuk</h1>
     <a href="adminer.php" target="_blank" class="btn-adminer">⚙️ Buka Adminer</a>
 </div>
 
